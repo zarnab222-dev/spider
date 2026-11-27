@@ -35,7 +35,7 @@ understanding or add a standing-robustness gate.
 
 The same day's issue cleanup archived #24, #26-#30, and #35-#37 as not planned.
 No remaining implementation or learning outcome was completed by closing them.
-Only #25 is active here, paired with `zarnab222-dev/spider#17`. Historical issue
+Only #25 is active here, paired with `haidmoham/spider#17`. Historical issue
 bodies and experiment records remain available. Reopen a lane or create a
 bounded experiment only when current work supplies a concrete reason.
 

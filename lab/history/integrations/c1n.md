@@ -1,6 +1,6 @@
 # C-1N integration target
 
-Target repository: `zarnab222-dev/spider` (legacy repository slug; public robot identity: **C-1N**)
+Target repository: `haidmoham/spider` (legacy repository slug; public robot identity: **C-1N**)
 
 C-1N is the longitudinal simulation robot. It integrates bench concepts and preserves visible checkpoints as the simulation becomes more physically grounded, statistically evaluated, and increasingly learned.
 
